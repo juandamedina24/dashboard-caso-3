@@ -4,7 +4,7 @@ import plotly.express as px
 import os
 
 st.set_page_config(
-    page_title="Production Elite Dashboard",
+    page_title="Production Elite Dashboard - Desarrollado por Juan David Medina Bolaños y Alejandro Jesurun Arévalo",
     page_icon="🏭",
     layout="wide",
     initial_sidebar_state="expanded"
